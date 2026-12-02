@@ -62,7 +62,7 @@ resource "aws_lambda_function" "api" {
   function_name    = "${var.prefix}-api"
   role             = aws_iam_role.lambda.arn
   handler          = "lambda.lambdaHandler"
-  runtime          = "nodejs22.x"
+  runtime          = "nodejs24.x"
   filename         = data.archive_file.placeholder.output_path
   source_code_hash = data.archive_file.placeholder.output_base64sha256
   timeout          = 30

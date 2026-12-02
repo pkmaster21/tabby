@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
       - run: npm ci
       - run: npm run build --workspace=packages/shared
@@ -70,7 +70,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
       - uses: aws-actions/configure-aws-credentials@v6
         with:
@@ -95,7 +95,7 @@ jobs:
           npx esbuild src/lambda.ts \
             --bundle \
             --platform=node \
-            --target=node22 \
+            --target=node24 \
             --outfile=dist/lambda.js
           cd dist && zip -r ../lambda.zip . && cd ..
 
