@@ -38,3 +38,6 @@
 
 - [x] **Terraform state locking** — handled automatically by Terraform Cloud (migrated from S3 backend)
 - [ ] **Lambda provisioned concurrency** — optional; eliminates cold-start latency on the first request after inactivity; set to 1 on the production alias once traffic justifies it
+- [ ] **Sentry (optional)**: create a project at https://sentry.io, then add `SENTRY_DSN` to GitHub secrets and `packages/web/.env`
+
+Production API Gateway URL: `https://fv2ywhx3oa.execute-api.us-east-1.amazonaws.com/`
